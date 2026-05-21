@@ -1,0 +1,8 @@
+transformers
+torch
+langchain-huggingface
+google-auth
+google-auth-oauthlib
+google-api-python-client
+python-telegram-bot
+python-dotenv
